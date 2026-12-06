@@ -79,7 +79,8 @@ function patch_proc(p, kp) {
 
 async function post_jailbreak() {
   const kexp_u8 = await load_file('src/ps5/kexp.bin');
-  const elfldr_u8 = await load_file('src/ps5/elfldr.elf');
+  logger.info('Loading pldmgr.elf (Payload Manager v0.6.6)');
+  const elfldr_u8 = await load_file('src/ps5/pldmgr.elf');
 
   const kexp_addr = kexp_u8.buffer.data();
   const kexp_page_size = kexp_u8.length.alignUp(PAGE_SIZE);
