@@ -1,0 +1,29 @@
+PS GAME STORE — GitHub Pages
+
+Prepared changes:
+- Original store image used as a full, uncropped background.
+- Transparent operation log and free-use label.
+- Original JavaScript and upstream license/credits preserved.
+- GitHub Pages deployment workflow included.
+- Local HTTPS certificate and local Python server excluded from publication.
+
+Not yet published. GitHub account/repository access is required.
+Upload this folder's contents to the main branch of the intended repository.
+In repository Settings > Pages, select GitHub Actions as the source.
+The Publish PS GAME STORE workflow publishes on pushes to main.
+Use the URL reported by the successful deployment.
+
+Required files included from the user's Desktop/payloads folder:
+payload.bin -> src/ps4/payload.bin
+elfldr-ps5.elf -> src/ps5/elfldr.elf
+kexp-v0.8-24cf6e5.bin -> src/ps5/kexp.bin
+All three copies were verified against their original SHA-256 hashes.
+Names were adjusted to match the paths requested by the original scripts.
+
+Device functionality has not been tested. The firmware ranges in README.md
+are upstream claims, not independently verified compatibility results.
+The original script starts automatically and requires a supported PlayStation
+browser; an unsupported-browser message on a desktop is expected.
+
+The image is displayed without cropping. On a portrait screen, empty space
+above and below it is intentional to preserve the entire store artwork.
